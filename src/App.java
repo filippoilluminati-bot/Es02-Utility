@@ -20,12 +20,35 @@ public class App {
     public static void main(String[] args) throws IOException {
         String titoloProgetto = "Esercitazione Java 25 - 4ª ITT";
         stampaIntestazione(titoloProgetto);
-
-        // Oggetto per la lettura dell'input da tastiera (es. String s = tastiera.readLine();)
-        BufferedReader tastiera = new BufferedReader(new InputStreamReader(System.in));
-
         // TODO: Inserisci qui il codice dell'esercizio
-        
+        int valore=0;
+        float val=0;
+        double v=0.0;
+        String stringa="";
+        String[] vociMenu = {"Inserisci intero", "Inserisci float", "Inserisci double", "Inserisci String"};
+        int scelta;
+        do {
+            scelta=Utility.mostraMenu("Inserimento valori", vociMenu);
+            switch (scelta) {
+                case 1: 
+                    valore=Utility.leggiIntero("inserisci un numero intero: "); 
+                    System.out.println("il valore inserito è: "+valore);
+                break;
+                case 2: 
+                    val=Utility.leggiFloat("inserisci un numero float: "); 
+                    System.out.println("il valore inserito è: "+val);
+                break;
+                case 3: 
+                    v=Utility.leggiDouble("inserisci un numero double: "); 
+                    System.out.println("il valore inserito è: "+v);
+                break;
+                case 4:
+                    stringa=Utility.lettiString("inserisci una stringa: ");
+                    System.out.println("la stringa inserita è: "+stringa);
+                break;
+                case 0: System.out.println("Chiusura programma..."); break;
+            }
+        } while (scelta != 0);
     }
 
     /**
@@ -39,3 +62,4 @@ public class App {
         System.out.println("=========================================");
     }
 }
+
