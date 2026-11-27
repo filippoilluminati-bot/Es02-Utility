@@ -26,7 +26,7 @@ public class Utility{
         return numero;
     }
     //funzione per leggere String
-    public static String lettiString(String messaggio){
+    public static String leggiString(String messaggio){
         String s=new String();
         boolean valido=false;
         do{
